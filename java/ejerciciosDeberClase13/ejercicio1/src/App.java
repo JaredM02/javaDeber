@@ -20,6 +20,18 @@ Enunciado:
 public class App {
     public static void main(String[] args) throws Exception {
         
-       
+        Mascota mascota1 = new Mascota("Sanson", "Conejo", 2); // Creamos el primer objeto usando el Constructor 
+        Mascota mascota2 = new Mascota("Jilguero", "Loro", 5); // Creamos el segundo objeto usando el Constructor
+
+
+        System.out.println("*** Primera Mascota ***"); // Presentamos en pantalla un titulo para la primera mascota
+        mascota1.mostrarInfo(); // Llamamos al metodo para mostrarInfo de mascota1
+        
+        System.out.println(); // Salto de linea
+
+        System.out.println("*** Segunda Mascota ***"); // Presentamos en pantalla un titulo para la segunda mascota
+        mascota2.mostrarInfo();// Llamamos al metodo para mostrarInfo de mascota2
+
+        System.out.println(); // Salto de linea
     }
 }
