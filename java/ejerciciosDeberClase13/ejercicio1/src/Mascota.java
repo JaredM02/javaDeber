@@ -10,6 +10,11 @@ public class Mascota {
         this.edad = edad; //  Se guarda en el atributo edad el valor recibido por el constructor 
     }
 
+    public void mostrarInfo(){ // Metodo que imprime la informacion de la mascota 
 
+        System.out.println("Nombre: " + nombre); // Mostramos el nombre de la mascota 
+        System.out.println("Especie: " + especie); // Mostramos la especie de la mascota 
+        System.out.println("Edad en años: " + edad); // Mostramos la edad de la mascota 
+    }
 
 }
